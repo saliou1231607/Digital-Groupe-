@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "221786214064";
+const WHATSAPP_NUMBER = "221780116617";
 
 const CATEGORY_LABELS = {
   canada: "Études au Canada",

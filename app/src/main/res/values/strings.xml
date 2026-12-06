@@ -74,7 +74,7 @@
     <string name="contact_cat_software">Installation de logiciels</string>
     <string name="contact_cat_cv">Création de CV</string>
     <string name="contact_name_label">Votre nom complet</string>
-    <string name="contact_name_hint">Ex. Aminata Diallo</string>
+    <string name="contact_name_hint">Entrez votre nom et prénom</string>
     <string name="contact_details_label">Décrivez votre besoin</string>
     <string name="contact_details_hint">Expliquez brièvement votre parcours, vos délais ou vos objectifs…</string>
     <string name="contact_preview_label">Aperçu du message prêt à envoyer</string>
@@ -82,8 +82,8 @@
     <string name="contact_share_action">Partager par un autre canal</string>
     <string name="contact_copied_feedback">Message copié dans le presse-papiers</string>
     <string name="contact_whatsapp_fallback">Impossible d’ouvrir WhatsApp automatiquement. Message prêt à partager.</string>
-    <string name="contact_whatsapp_number_digits">221786214064</string>
-    <string name="contact_whatsapp_number_display">WhatsApp direct : +221 78 621 40 64</string>
+    <string name="contact_whatsapp_number_digits">221780116617</string>
+    <string name="contact_whatsapp_number_display">WhatsApp direct : +221 78 011 66 17</string>
 
     <!-- Accessibility Content Descriptions -->
     <string name="cd_hero_accueil">Illustration représentant les études au Canada et en France reliées aux services numériques</string>
