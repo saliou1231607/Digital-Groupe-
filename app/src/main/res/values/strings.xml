@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Digitale Groupe</string>
+
+    <!-- Navigation -->
+    <string name="nav_accueil">Accueil</string>
+    <string name="nav_etudes">Études</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_contact">Contact</string>
+
+    <!-- Brand & Common -->
+    <string name="brand_name">Digitale Groupe</string>
+    <string name="brand_tagline">Études &amp; Services Numériques</string>
+    <string name="cta_whatsapp">Nous écrire sur WhatsApp</string>
+    <string name="cta_discover_studies">Découvrir les études</string>
+    <string name="cta_discover_services">Voir nos services</string>
+    <string name="cta_prepare_project">Présenter mon projet</string>
+
+    <!-- Accueil -->
+    <string name="home_badge">Accompagnement &amp; Solutions Digitales</string>
+    <string name="home_h1">Vos projets d’études et numériques prennent forme ici</string>
+    <string name="home_intro">Digitale Groupe vous accompagne dans votre projet d’études au Canada ou en France et vous propose des services numériques adaptés à vos besoins.</string>
+    <string name="home_section_pillars">Nos deux pôles d’expertise</string>
+    <string name="home_pillar_studies_title">Études à l’étranger</string>
+    <string name="home_pillar_studies_desc">Orientation, préparation de dossier et démarches d’accompagnement pour étudier au Canada ou en France.</string>
+    <string name="home_pillar_services_title">Services numériques</string>
+    <string name="home_pillar_services_desc">Conception de sites web et d’applications mobiles, installation de logiciels et création de CV.</string>
+    <string name="home_quick_contact_title">Un besoin précis ?</string>
+    <string name="home_quick_contact_desc">Discutez directement avec notre équipe pour faire le point sur votre projet.</string>
+
+    <!-- Études à l'étranger -->
+    <string name="studies_badge">Canada &amp; France</string>
+    <string name="studies_h1">Préparez votre projet d’études au Canada ou en France</string>
+    <string name="studies_intro">Vous souhaitez étudier à l’étranger ? Digitale Groupe vous accompagne dans la préparation de votre projet d’études au Canada ou en France. Contactez-nous pour présenter votre situation et discuter des prochaines étapes.</string>
+    <string name="studies_destinations_title">Choisissez votre destination</string>
+    <string name="studies_canada_title">Étudier au Canada</string>
+    <string name="studies_canada_subtitle">Universités, collèges et programmes techniques</string>
+    <string name="studies_canada_points">• Analyse de votre profil académique\n• Sélection d’établissements et de programmes\n• Préparation du dossier d’admission\n• Suivi des étapes d’installation et de départ</string>
+    <string name="studies_france_title">Étudier en France</string>
+    <string name="studies_france_subtitle">Universités, grandes écoles et formations spécialisées</string>
+    <string name="studies_france_points">• Définition du projet d’études et de carrière\n• Constitution et relecture du dossier de candidature\n• Préparation aux entretiens d’orientation\n• Accompagnement personnalisé jusqu’à l’inscription</string>
+    <string name="studies_steps_title">Comment nous avançons ensemble</string>
+    <string name="studies_step_1_title">1. Évaluation de votre situation</string>
+    <string name="studies_step_1_desc">Échange initial sur votre parcours, vos diplômes et votre objectif.</string>
+    <string name="studies_step_2_title">2. Structuration du projet</string>
+    <string name="studies_step_2_desc">Choix du pays, de la filière et calendrier des démarches possibles.</string>
+    <string name="studies_step_3_title">3. Préparation du dossier</string>
+    <string name="studies_step_3_desc">Mise en forme des pièces justificatives, CV et lettres de motivation.</string>
+    <string name="studies_cta_destination">Discuter de ce projet</string>
+
+    <!-- Services numériques -->
+    <string name="services_badge">Solutions Digitales</string>
+    <string name="services_h1">Des services numériques pour vos projets</string>
+    <string name="services_intro">Digitale Groupe vous accompagne dans vos projets numériques, de la conception de sites web et d’applications mobiles à l’installation de logiciels et à la création de CV.</string>
+    <string name="services_card_1_title">Conception de sites web et d’applications mobiles</string>
+    <string name="services_card_1_desc">Présentez votre idée et échangeons sur votre projet de site web ou d’application mobile.</string>
+    <string name="services_card_1_tag">Web &amp; Mobile</string>
+    <string name="services_card_2_title">Installation de logiciels</string>
+    <string name="services_card_2_desc">Contactez-nous pour discuter de vos besoins en installation de logiciels.</string>
+    <string name="services_card_2_tag">Outils &amp; Bureautique</string>
+    <string name="services_card_3_title">Création de CV</string>
+    <string name="services_card_3_desc">Faites le point sur votre parcours et préparez un CV clair pour présenter votre profil.</string>
+    <string name="services_card_3_tag">Carrière &amp; Profil</string>
+    <string name="services_request_cta">Demander ce service</string>
+
+    <!-- Contact -->
+    <string name="contact_badge">Échange Direct</string>
+    <string name="contact_h1">Parlons de votre projet</string>
+    <string name="contact_intro">Études à l’étranger ou service numérique : décrivez votre besoin à Digitale Groupe et contactez-nous pour en discuter.</string>
+    <string name="contact_form_title">Préparez votre message</string>
+    <string name="contact_category_label">Domaine de votre projet</string>
+    <string name="contact_cat_canada">Études au Canada</string>
+    <string name="contact_cat_france">Études en France</string>
+    <string name="contact_cat_web_mobile">Site web / App mobile</string>
+    <string name="contact_cat_software">Installation de logiciels</string>
+    <string name="contact_cat_cv">Création de CV</string>
+    <string name="contact_name_label">Votre nom complet</string>
+    <string name="contact_name_hint">Ex. Aminata Diallo</string>
+    <string name="contact_details_label">Décrivez votre besoin</string>
+    <string name="contact_details_hint">Expliquez brièvement votre parcours, vos délais ou vos objectifs…</string>
+    <string name="contact_preview_label">Aperçu du message prêt à envoyer</string>
+    <string name="contact_copy_action">Copier le message</string>
+    <string name="contact_share_action">Partager par un autre canal</string>
+    <string name="contact_copied_feedback">Message copié dans le presse-papiers</string>
+    <string name="contact_whatsapp_fallback">Impossible d’ouvrir WhatsApp automatiquement. Message prêt à partager.</string>
+    <string name="contact_whatsapp_number_digits">221786214064</string>
+    <string name="contact_whatsapp_number_display">WhatsApp direct : +221 78 621 40 64</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_hero_accueil">Illustration représentant les études au Canada et en France reliées aux services numériques</string>
+    <string name="cd_img_etudes">Illustration de passeport, boussole et livres universitaires pour les études à l’étranger</string>
+    <string name="cd_img_services">Illustration de smartphone, ordinateur portable et CV pour les services numériques</string>
+</resources>

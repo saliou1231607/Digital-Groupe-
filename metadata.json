@@ -1,0 +1,6 @@
+{
+  "name": "Digitale Groupe",
+  "description": "Digitale Groupe : accompagnement pour vos projets d'études au Canada ou en France et services numériques (sites web, applications mobiles, logiciels et création de CV).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

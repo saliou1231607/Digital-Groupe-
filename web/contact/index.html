@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacter Digitale Groupe | Études et services numériques</title>
+    <meta
+      name="description"
+      content="Contactez Digitale Groupe pour parler de votre projet d’études au Canada ou en France, ou demander des informations sur nos services numériques."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="../assets/logo_digital_groupe.png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-logo-wrap">
+            <img src="../assets/logo_digital_groupe.png" alt="Logo Digital Groupe" />
+          </span>
+          <span>
+            <span class="brand-title">Digitale Groupe</span>
+            <span class="brand-subtitle">Études &amp; Services Numériques</span>
+          </span>
+        </a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav id="primaryNav" class="nav-links" aria-label="Navigation principale">
+          <a href="../index.html" class="nav-link">Accueil</a>
+          <a href="../etudes-etranger/index.html" class="nav-link">Études à l’étranger</a>
+          <a href="../services-numeriques/index.html" class="nav-link">Services numériques</a>
+          <a href="index.html" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="pill-badge">Échange Direct</span>
+          <h1>Parlons de votre projet</h1>
+          <p class="lead">
+            Études à l’étranger ou service numérique : décrivez votre besoin à Digitale Groupe et
+            contactez-nous pour en discuter.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="card">
+              <h2>Préparez votre message</h2>
+
+              <div class="form-group">
+                <label>Domaine de votre projet</label>
+                <div id="contactCategoryChips" class="chip-row">
+                  <button type="button" class="chip-btn active" data-category="canada">
+                    Études au Canada
+                  </button>
+                  <button type="button" class="chip-btn" data-category="france">
+                    Études en France
+                  </button>
+                  <button type="button" class="chip-btn" data-category="web-mobile">
+                    Site web / App mobile
+                  </button>
+                  <button type="button" class="chip-btn" data-category="logiciels">
+                    Installation de logiciels
+                  </button>
+                  <button type="button" class="chip-btn" data-category="cv">Création de CV</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactName">Votre nom complet</label>
+                <input
+                  id="contactName"
+                  class="input-field"
+                  type="text"
+                  placeholder="Ex. Aminata Diallo"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contactDetails">Décrivez votre besoin</label>
+                <textarea
+                  id="contactDetails"
+                  class="textarea-field"
+                  rows="5"
+                  placeholder="Expliquez brièvement votre parcours, vos délais ou vos objectifs…"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="card">
+              <span class="card-tag">Aperçu du message prêt à envoyer</span>
+              <div id="messagePreview" class="preview-box"></div>
+
+              <a
+                id="whatsappSendBtn"
+                href="https://wa.me/221786214064"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                Nous écrire sur WhatsApp
+              </a>
+
+              <p class="whatsapp-caption">WhatsApp direct : +221 78 621 40 64</p>
+
+              <button id="copyMessageBtn" type="button" class="btn btn-outline">
+                Copier le message
+              </button>
+              <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Digitale Groupe — Études &amp; Services Numériques</span>
+        <div class="footer-links">
+          <a href="../index.html">Accueil</a>
+          <a href="../etudes-etranger/index.html">Études à l’étranger</a>
+          <a href="../services-numeriques/index.html">Services numériques</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>

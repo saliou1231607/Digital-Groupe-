@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Étudier au Canada ou en France | Digitale Groupe</title>
+    <meta
+      name="description"
+      content="Vous envisagez des études au Canada ou en France ? Présentez votre projet à Digitale Groupe et échangeons sur les démarches d’accompagnement possibles."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="../assets/logo_digital_groupe.png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-logo-wrap">
+            <img src="../assets/logo_digital_groupe.png" alt="Logo Digital Groupe" />
+          </span>
+          <span>
+            <span class="brand-title">Digitale Groupe</span>
+            <span class="brand-subtitle">Études &amp; Services Numériques</span>
+          </span>
+        </a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav id="primaryNav" class="nav-links" aria-label="Navigation principale">
+          <a href="../index.html" class="nav-link">Accueil</a>
+          <a href="index.html" class="nav-link active">Études à l’étranger</a>
+          <a href="../services-numeriques/index.html" class="nav-link">Services numériques</a>
+          <a href="../contact/index.html" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="pill-badge">Canada &amp; France</span>
+          <h1>Préparez votre projet d’études au Canada ou en France</h1>
+          <p class="lead">
+            Vous souhaitez étudier à l’étranger ? Digitale Groupe vous accompagne dans la
+            préparation de votre projet d’études au Canada ou en France. Contactez-nous pour
+            présenter votre situation et discuter des prochaines étapes.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="banner-illustration">
+            <img
+              src="../assets/img_etudes_etranger.jpg"
+              alt="Accompagnement études au Canada et en France"
+            />
+          </div>
+
+          <div class="section-heading">
+            <h2>Choisissez votre destination</h2>
+          </div>
+
+          <div class="chip-row">
+            <button id="tabCanada" type="button" class="chip-btn active">Canada</button>
+            <button id="tabFrance" type="button" class="chip-btn">France</button>
+          </div>
+
+          <div id="panelCanada" class="card">
+            <span class="card-tag">Destination Canada</span>
+            <h3>Étudier au Canada</h3>
+            <p>Universités, collèges et programmes techniques</p>
+            <ul class="checklist">
+              <li>Analyse de votre profil académique</li>
+              <li>Sélection d’établissements et de programmes</li>
+              <li>Préparation du dossier d’admission</li>
+              <li>Suivi des étapes d’installation et de départ</li>
+            </ul>
+            <div>
+              <a href="../contact/index.html?projet=canada" class="btn btn-navy">
+                Discuter de ce projet →
+              </a>
+            </div>
+          </div>
+
+          <div id="panelFrance" class="card" hidden>
+            <span class="card-tag">Destination France</span>
+            <h3>Étudier en France</h3>
+            <p>Universités, grandes écoles et formations spécialisées</p>
+            <ul class="checklist">
+              <li>Définition du projet d’études et de carrière</li>
+              <li>Constitution et relecture du dossier de candidature</li>
+              <li>Préparation aux entretiens d’orientation</li>
+              <li>Accompagnement personnalisé jusqu’à l’inscription</li>
+            </ul>
+            <div>
+              <a href="../contact/index.html?projet=france" class="btn btn-navy">
+                Discuter de ce projet →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Comment nous avançons ensemble</h2>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <span class="step-badge">1</span>
+              <h3>Évaluation de votre situation</h3>
+              <p>Échange initial sur votre parcours, vos diplômes et votre objectif.</p>
+            </div>
+            <div class="card">
+              <span class="step-badge">2</span>
+              <h3>Structuration du projet</h3>
+              <p>Choix du pays, de la filière et calendrier des démarches possibles.</p>
+            </div>
+            <div class="card">
+              <span class="step-badge">3</span>
+              <h3>Préparation du dossier</h3>
+              <p>Mise en forme des pièces justificatives, CV et lettres de motivation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Digitale Groupe — Études &amp; Services Numériques</span>
+        <div class="footer-links">
+          <a href="../index.html">Accueil</a>
+          <a href="../services-numeriques/index.html">Services numériques</a>
+          <a href="../contact/index.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>
